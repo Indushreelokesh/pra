@@ -1,0 +1,6 @@
+number = 10
+
+if number % 2 = 0   # mistake: single = and missing :
+    print("Even number")
+else
+    print("Odd number")  # mistake: missing :
